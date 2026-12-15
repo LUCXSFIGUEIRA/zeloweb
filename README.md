@@ -13,7 +13,7 @@ HTML, CSS e JavaScript puros, sem etapa de build.
 │   ├── css/
 │   │   ├── tokens.css      # tokens da marca (cores, fontes, espaços, raios)
 │   │   ├── style.css       # estilos da página (claro e escuro)
-│   │   └── black-november.css  # tema da campanha de novembro (remover em dezembro)
+│   │   └── natal.css       # tema da campanha de Natal (remover em janeiro)
 │   ├── img/                # capturas do site real do Studio C Beauty
 │   └── logo/               # logo, favicon e avatar em SVG
 └── README.md
@@ -28,14 +28,14 @@ HTML, CSS e JavaScript puros, sem etapa de build.
 | Instagram | rodapé do `index.html` |
 | Cores e fontes | `assets/css/tokens.css` |
 
-## Black November (novembro de 2026)
+## Natal (dezembro de 2026)
 
-A página está no tema da campanha: site vitalício por R$ 249, domínio grátis, até 30/11.
+A página está no tema de Natal e **sem preços**: todos os botões levam ao WhatsApp para consultar as condições de fim de ano.
 
-- Visual: `assets/css/black-november.css`, carregado depois do `style.css`.
-- Conteúdo: blocos marcados `BLACK NOVEMBER` no `index.html` (faixa do topo, letreiro, contagem regressiva).
-- Prazo da contagem: constante `FIM` no script do fim do `index.html`. Quando o prazo passa, a contagem mostra "encerrada".
-- Para encerrar a campanha: remova o `<link>` do `black-november.css` e volte os textos e preços pelo histórico do git.
+- Visual: `assets/css/natal.css`, carregado depois do `style.css`.
+- Conteúdo: blocos marcados `NATAL` no `index.html` (faixa do topo, letreiro, neve no hero).
+- Ao mudar qualquer CSS, atualize o número `?v=` nos `<link>` do `index.html`, senão o navegador pode usar o estilo antigo.
+- Para encerrar a campanha: remova o `<link>` do `natal.css` e volte os textos pelo histórico do git.
 
 ## Como abrir localmente
 
